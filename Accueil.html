@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Mahal - M.C.N.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+
+    <aside class="side-menu">
+        <div class="menu-search">
+            <input type="text" placeholder="rechercher...">
+            <span class="search-icon">🔍</span>
+        </div>
+        <ul class="menu-list">
+            <li class = "active"><a href="#">Accueil</a></li>
+            <li><a href="Glossaire.html">Glossaire</a></li>
+            <li><a href="Histoire.html">Histoire</a></li>
+            <li><a href="Architecture.html">Architecture</a></li>
+            <li><a href="#">Accesibilité</a></li>
+            <li><a href="Equipe.html">Contact</a></li>
+        </ul>
+    </aside>
+
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+
+    <div class="main-wrapper">
+
+        <nav class="top-nav">
+            <div class="logo-box">
+                <div class="logo-box">
+                    <a href="#"><img src="images/MCN.png" alt="MCN – Médiation Culturelle et Numérique" class="logo-img"></a>
+                </div>
+
+            </div>
+            <div class="nav-right">
+                <span class="lang-selector">▾ fr</span>
+                <label for="menu-toggle" class="menu-trigger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1>L'un des plus beau mausolée <br> du monde...</h1>
+                <div class="quote-container">
+                    <p class="quote">"Le Taj Mahal s'élève au-dessus des rives du fleuve comme une larme solitaire suspendue sur la joue du temps."</p>
+                    <span class="author">— Rabindranath Tagore</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="intro-text">
+            <h2>Taj Mahal,<br>La Couronne du Palais...</h2>
+            <p>Le Taj Mahal, situé à Agra, en Inde, est l’un des monuments les plus emblématiques au monde. Il représente un chef d’œuvre d’architecture moghole, mêlant avec raffinement les influences persanes, ottomanes et indiennes. Son impressionnant dôme de marbre blanc se dresse au cœur de jardins soigneusement aménagés, entouré de fontaines et de pavillons annexes. 
+            Inscrit au patrimoine mondial de l’UNESCO, le Taj Mahal attire chaque année des millions de visiteurs venus admirer sa beauté saisissante et sa charge émotionnelle.
+            Le monument est autant un joyau architectural qu’un symbole d’amour éternel. La légende de Shah Jahan construisant ce tombeau pour honorer la mémoire de Mumtaz Mahal ne fait qu’amplifier la magie qui entoure ce lieu hors du temps.
+            </p>
+        </section>
+
+        <section class="intro-image">
+            <img src="images/Taj-Darkhal.png" alt="Vue du Taj Mahal">
+        </section>
+
+        <section id="histoire" class="history-section">
+            <div class="bg-calligraphy">Son histoire.</div>
+            <div class="container history-grid">
+                
+                <div class="expandable-card">
+                    <input type="checkbox" id="expand1" class="expand-check">
+                    <div class="card-content">
+
+                        <h3>La genèse du Taj Mahal</h3>
+                        <p>Mumtaz Mahal, Femme de l’empereur Shah Jahan, meurt en 1631 en donnant naissance à leur quatorzième enfant. Cette perte bouleversa profondément l’empereur et devint le point de départ d’un projet monumental: un mausolé sans pareil pour honorer sa défunte épouse...</p>
+
+                        <div class="extra-text">
+                            <p> L’histoire du Taj Mahal est intimement liée à celle de l’empire moghol, une des périodes les plus prospères et influentes de l’histoire indienne. Sous le règnede Shah Jahan, cinquième empereur de la dynastie moghole, le sous-continent atteignit un apogée culturel et architectural. Fils de Jahangir, Shah Jahan hérita d’un empire puissant et stable. Pourtant, sa vie fut marquée par des tragédies personnelles, notamment la perte de sa bien-aimée épouse, Mumtaz Mahal, qui mourut en 1631 en donnant naissance à leur quatorzième enfant. Cette perte bouleversa profondément l’empereur et devint le point de départ de son projet monumental. </p>
+                            <p><br>Le contexte historique de cette période montre une convergence unique de richesse, de savoir-faire artistique et d’influences culturelles venues de Perse, d’Asie centrale et d’Inde, qui créèrent un environnement favorable à la construction de structures majestueuses comme le Taj Mahal.</p>
+                        </div>
+
+                        <label for="expand1" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+
+                <div class="expandable-card offset">
+                    <input type="checkbox" id="expand2" class="expand-check">
+                    <div class="card-content">
+                        <h3>Enjeux politiques</h3>
+                        <p>Shah Jahan ne cherchait pas seulement à honorer la mémoire de Mumtaz Mahal, mais aussi à renforcer son propre prestige impérial. Le projet mobilisa les meilleurs architectes, artistes et artisans de l’époque recrutés non seulement en Inde, mais aussi dans les régions avoisinantes comme la Perse et l’Asie centrale...</p>
+                        <div class="extra-text">
+                            <p>À travers la construction du Taj Mahal, il ne cherchait pas seulement à honorer la mémoire de Mumtaz Mahal, mais aussi à renforcer son propre prestige impérial. Le projet mobilisa les meilleurs architectes, artistes et artisans de l’époque recrutés non seulement en Inde, mais aussi dans les régions avoisinantes comme la Perse et l’Asie centrale. Les Moghols, grands mécènes des arts, voyaient dans l’architecture une manière de fusionner diverses traditions tout en affirmant leur vision universelle de la grandeur impériale.</p>
+                            <p><br>En ce sens, le Taj Mahal représente aussi l’apogée du style moghol, qui marie harmonieusement les influences islamiques, persanes et hindoues. Ce projet colossal fut aussi une manière pour Shah Jahan de s’inscrire dans la continuité de ses ancêtres tout en surpassant leurs réalisations.</p>
+                        </div>
+                        <label for="expand2" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+                 <div class="expandable-card">
+                    <input type="checkbox" id="expand3" class="expand-check">
+                    <div class="card-content">
+                        <h3>Déclin et redécouverte</h3>
+                        <p>Au XVIIIe siècle, l’Inde connut des invasions et des conflits qui entraînèrent l’abandon progressif de nombreux monuments et le mausolée fut pillé à plusieurs reprises. À l’époque coloniale britannique, il suscita un regain d’intérêt en raison de son caractère exotique et romantique et des travaux de restauration au XIXe siècle ont été menés pour préserver cet héritage culture...</p>
+                        <div class="extra-text">
+                            <p>L’histoire du Taj Mahal est aussi celle de son déclin et de sa redécouverte. Après la mort de Shah Jahan, l’empire moghol commença à s’affaiblir sous le règne de ses successeurs. </p>
+                            <p><br>Au XVIIIe siècle, l’Inde connut des invasions et des conflits qui entraînèrent l’abandon progressif de nombreux monuments moghols, dont le Taj Mahal. Le mausolée fut pillé à plusieurs reprises, ses pierres précieuses et ses ornements en métaux précieux étant arrachés par des envahisseurs ou des dirigeants locaux. À l’époque coloniale britannique, le Taj Mahal suscita un regain d’intérêt en raison de son caractère exotique et romantique. Les Britanniques lancèrent des travaux de restauration au XIXe siècle pour préserver cet héritage culturel, mais ces interventions modifièrent parfois certains éléments de son apparence originale. </p>
+                            <p><br>Aujourd’hui, le Taj Mahal est un témoin précieux de l’histoire tumultueuse de l’Inde, un monument qui incarne les gloires passées et les défis de la préservation du patrimoine dans un monde moderne.</p>
+                        </div>
+                        <label for="expand3" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="couple" class="imperial-section">
+            
+            <div class="shah-jahan-container">
+                <div class="section-header">
+                    <h2>Le couple <br> imperial.</h2>
+                    <p class="subtitle">Qui sont ces deux monarques à l'origine du mausolée...</p>
+                </div>
+
+                <div class="bio-content">
+                    <div class="portrait-wrapper">
+                        <div class="gold-frame">
+                            <img src="images/s-l1200.jpg" alt="Shah Jahan">
+                        </div>
+                    </div>
+                    <div class="text-wrapper">
+                        <h3>Shah Jahan</h3>
+                        <span class="role">5e Empereur de la Dynastie Moghole</span>
+                        <span class="role">Règne: 1628 - 1658</span>
+                        <p>
+Né Shahab-ud-din Muhammad Shah Jahan, également connu sous les noms de Shah Jehan ou Shahjehan, il voit le jour le 5 janvier 1592 à Lahore (actuel Pakistan). Fils de l'empereur Jahangir et de la princesse Manmati, il accède au trône en 1628 et règne pendant trois décennies marquées par la splendeur architecturale et culturelle de l’Empire moghol.
+Son règne est surtout célèbre pour la construction du Taj Mahal, somptueux mausolée édifié à Agra en mémoire de sa bien-aimée épouse Mumtaz Mahal. C’est également là qu’il repose aujourd’hui, après son décès survenu le 22 janvier 1666 à l’âge de 74 ans.
+Il fut succédé par son fils Aurangazeb.
+Shah Jahan eut plusieurs épouses, dont Akbarabadi Mahal, Kandahari Mahal, Hasina Begum Sahiba, Muti Begum Sahiba, Qudsia Begum Sahiba, Fatehpuri Mahal, Sahiba, Sarhindi Begum Sahiba et Shrimati Manbhavathi Baiji Lal Sahiba — mais Mumtaz Mahal demeure l'amour éternel auquel il dédia l'une des merveilles du monde.
+</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mumtaz-container">
+                <div class="bio-content reverse-layout">
+                    <div class="text-wrapper text-light">
+                        <h3>Mumtaz Mahal</h3>
+                        <span class="role">Aussi surnommée “Exotic Beauty” par la population de l’Inde.</span>
+                        <p>
+
+Née Arjumand Banu Begum en avril 1593 à Agra, Mumtaz Mahal est célèbre non seulement pour sa beauté légendaire — surnommée Exotic Beauty par le peuple de l’Inde — mais aussi pour l’amour éternel que lui porta son époux, l’empereur Shah Jahan.</p>
+<p>Fille du noble persan Abdul Hasan Asaf Khan, elle appartenait à la dynastie moghole par sa naissance et par son mariage. Leur union fut marquée par une profonde affection et une grande complicité.
+Elle décède tragiquement le 17 juin 1631 à Burhanpur, alors qu’elle donnait naissance à leur quatorzième enfant. Son décès plongea l’empereur dans un profond deuil, inspirant la construction du Taj Mahal, chef-d'œuvre d’architecture dédié à sa mémoire.</p>
+                    </div>
+                    <div class="portrait-wrapper">
+                        <div class="gold-frame">
+                            <img src="images/Mumtaz_Mahal.jpg" alt="Mumtaz Mahal">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="visiteurs" class="visitors-section">
+            <div class="visitors-header">
+                <h2>Les visiteurs <br> remarquables.</h2>
+                <span class="bird-icon">🦅</span>
+            </div>
+
+            <div class="visitors-grid">
+                <div class="visitor-card">
+                    <h4>Princesse Diana</h4>
+                    <p>En 1992, elle a posé seule sur le banc de marbre (aujourd'hui appelé "banc de Diana"). Elle a parlé de ce moment comme :</p>
+                    <p class="quote-small">"UNE EXPÉRIENCE CURATIVE".</p>
+                </div>
+
+                <div class="visitor-card">
+                    <h4>Mark Twain</h4>
+                    <p>L'écrivain américain Mark Twain a visité le Taj Mahal à la fin du XIXe siècle et a été frappé par sa majesté.</p>
+                    <p class="quote-small">"ON NE PEUT PAS DIRE QU'IL EST BEAU, IL DÉFIE LES MOTS."</p>
+                </div>
+                
+                 <div class="visitor-card">
+                    <h4>Rabindranath Tagore</h4>
+                    <p>Le lauréat du prix Nobel a poétiquement décrit le Taj Mahal comme :</p>
+                    <p class="quote-small">"UNE LARME SUR LA JOUE DU TEMPS."</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="mcn-watermark">
+                        <img src="images/MCN.png" alt="MCN">
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <a href="#">Contact</a>
+                    <a href="#">Réseaux</a>
+                    <a href="Equipe.html">Qui sommes-nous ?</a>
+                </div>
+            </div>
+            <div class="unesco-watermark">UNESCO.</div>
+        </footer>
+
+
+</body>
+</html>

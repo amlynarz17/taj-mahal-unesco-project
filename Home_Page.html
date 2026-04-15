@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taj Mahal - M.C.N.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+
+    <aside class="side-menu">
+        <div class="menu-search">
+            <input type="text" placeholder="rechercher...">
+            <span class="search-icon">🔍</span>
+        </div>
+        <ul class="menu-list">
+            <li class = "active"><a href="#">Home Page</a></li>
+            <li><a href="#">Introduction</a></li>
+            <li><a href="#">History</a></li>
+            <li><a href="Architecture.html">Architecture</a></li>
+            <li><a href="#">Accesibility</a></li>
+            <li><a href="Equipe.html">Contact</a></li>
+        </ul>
+    </aside>
+
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+
+    <div class="main-wrapper">
+
+        <nav class="top-nav">
+            <div class="logo-box">
+                <div class="logo-box">
+                    <img src="images/MCN.png" alt="MCN – Médiation Culturelle et Numérique" class="logo-img">
+                </div>
+
+            </div>
+            <div class="nav-right">
+                <span class="lang-selector">▾ eng</span>
+                <label for="menu-toggle" class="menu-trigger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1>The greatest Mausoleum<br> of the world...</h1>
+                <div class="quote-container">
+                    <p class="quote">"Taj Mahal rises above the riverbank as a lonely tear suspended above the face of time."</p>
+                    <span class="author">— Rabindranath Tagore</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="intro-text">
+            <h2>Taj Mahal,<br>The crown of the Palace...</h2>
+            <p>Le Taj Mahal, situé à Agra, en Inde, est l'un des monuments les plus emblématiques au monde. Il représente un chef-d'œuvre d'architecture moghole, mêlant avec raffinement les influences persanes, ottomanes et indiennes.</p>
+        </section>
+
+        <section class="intro-image">
+            <img src="images/Taj-Darkhal.png" alt="Vue du Taj Mahal">
+        </section>
+
+        <section id="histoire" class="history-section">
+            <div class="bg-calligraphy">Son histoire.</div>
+            <div class="container history-grid">
+                
+                <div class="expandable-card">
+                    <input type="checkbox" id="expand1" class="expand-check">
+                    <div class="card-content">
+
+                        <h3>La genèse du Taj Mahal</h3>
+                        <p>Mumtaz Mahal, femme de l'empereur Shah Jahan...</p>
+
+                        <div class="extra-text">
+                            <p>Cette perte bouleversa profondément l'empereur...</p>
+                        </div>
+
+                        <label for="expand1" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+
+                <div class="expandable-card offset">
+                    <input type="checkbox" id="expand2" class="expand-check">
+                    <div class="card-content">
+                        <h3>Enjeux politiques</h3>
+                        <p>Shah Jahan ne cherchait pas seulement à honorer la mémoire de Mumtaz Mahal, mais aussi à renforcer son prestige.</p>
+                        <div class="extra-text">
+                            <p>Le projet mobilisa les meilleurs architectes, artistes et artisans de l'époque recrutés non seulement en Inde, mais aussi en Perse et en Asie centrale. C'était une démonstration de puissance.</p>
+                        </div>
+                        <label for="expand2" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+                 <div class="expandable-card">
+                    <input type="checkbox" id="expand3" class="expand-check">
+                    <div class="card-content">
+                        <h3>Déclin et redécouverte</h3>
+                        <p>Au XVIIIe siècle, l'Inde connut des invasions qui entraînèrent l'abandon progressif de nombreux monuments.</p>
+                        <div class="extra-text">
+                            <p>À l'époque coloniale britannique, il suscita un regain d'intérêt en raison de son caractère exotique et romantique. Des travaux de restauration furent menés pour préserver cet héritage.</p>
+                        </div>
+                        <label for="expand3" class="arrow-btn">∨</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="couple" class="imperial-section">
+            
+            <div class="shah-jahan-container">
+                <div class="section-header">
+                    <h2>Le couple <br> imperial.</h2>
+                    <p class="subtitle">Qui sont ces deux monarques à l'origine du mausolée...</p>
+                </div>
+
+                <div class="bio-content">
+                    <div class="portrait-wrapper">
+                        <div class="gold-frame">
+                            <img src="images/s-l1200.jpg" alt="Shah Jahan">
+                        </div>
+                    </div>
+                    <div class="text-wrapper">
+                        <h3>Shah Jahan</h3>
+                        <span class="role">5e Empereur de la Dynastie Moghole</span>
+                        <p>Fils de l'empereur Jahangir, il accède au trône en 1628. Son règne est marqué par la splendeur architecturale, dont le Taj Mahal est le joyau.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mumtaz-container">
+                <div class="bio-content reverse-layout">
+                    <div class="text-wrapper text-light">
+                        <h3>Mumtaz Mahal</h3>
+                        <span class="role">"Exotic Beauty"</span>
+                        <p>Née Arjumand Banu Begum, elle est célèbre pour sa beauté et l'amour éternel que lui porta Shah Jahan. Son décès tragique inspira la construction du mausolée.</p>
+                    </div>
+                    <div class="portrait-wrapper">
+                        <div class="gold-frame">
+                            <img src="images/Mumtaz_Mahal.jpg" alt="Mumtaz Mahal">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="visiteurs" class="visitors-section">
+            <div class="visitors-header">
+                <h2>Les visiteurs <br> remarquables.</h2>
+                <span class="bird-icon">🦅</span>
+            </div>
+
+            <div class="visitors-grid">
+                <div class="visitor-card">
+                    <h4>Princesse Diana</h4>
+                    <p>En 1992, elle a posé seule sur le banc de marbre (aujourd'hui appelé "banc de Diana"). Elle a parlé de ce moment comme :</p>
+                    <p class="quote-small">"UNE EXPÉRIENCE CURATIVE".</p>
+                </div>
+
+                <div class="visitor-card">
+                    <h4>Mark Twain</h4>
+                    <p>L'écrivain américain Mark Twain a visité le Taj Mahal à la fin du XIXe siècle et a été frappé par sa majesté.</p>
+                    <p class="quote-small">"ON NE PEUT PAS DIRE QU'IL EST BEAU, IL DÉFIE LES MOTS."</p>
+                </div>
+                
+                 <div class="visitor-card">
+                    <h4>Rabindranath Tagore</h4>
+                    <p>Le lauréat du prix Nobel a poétiquement décrit le Taj Mahal comme :</p>
+                    <p class="quote-small">"UNE LARME SUR LA JOUE DU TEMPS."</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="mcn-watermark">
+                        <img src="images/MCN.png" alt="MCN">
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <a href="#">Contact</a>
+                    <a href="#">Réseaux</a>
+                    <a href="#">Qui sommes-nous ?</a>
+                </div>
+            </div>
+            <div class="unesco-watermark">UNESCO.</div>
+        </footer>
+
+
+</body>
+</html>

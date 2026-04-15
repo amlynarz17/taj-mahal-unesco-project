@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture - M.C.N.</title>
+    <link rel="stylesheet" href="style.css"> <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    <aside class="side-menu">
+        <div class="menu-search">
+            <input type="text" placeholder="rechercher...">
+            <span class="search-icon">🔍</span>
+        </div>
+        <ul class="menu-list">
+            <li><a href="Accueil.html">Accueil</a></li>
+            <li><a href="Glossaire.html">Glossaire</a></li>
+            <li><a href="Histoire.html">Histoire</a></li>
+            <li class = "active"><a href="#">Architecture</a></li>
+            <li><a href="#">Accesibilité</a></li>
+            <li><a href="Equipe.html">Contact</a></li>
+        </ul>
+    </aside>
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <div class="main-wrapper">
+
+        <nav class="top-nav">
+            <div class="logo-box">
+                <a href="Accueil.html"><img src="images/MCN.png" alt="MCN – Médiation Culturelle et Numérique" class="logo-img"></a>
+            </div>
+            <div class="nav-right">
+                <span class="lang-selector">▾ fr</span>
+                <label for="menu-toggle" class="menu-trigger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+            </div>
+        </nav>
+
+        <main class="arch-page-container">
+            
+            <div class="arch-header">
+                <h1>Architecture.</h1>
+                <p class="subtitle">De sa construction à nos jours, il a tenu<br>malgré les tumultes...</p>
+
+                
+            </div>
+
+
+            
+            </section>
+
+
+            <div class="arch-grid">
+
+                <div class="arch-column">
+                    
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch1" class="expand-check">
+                        <div class="card-content">
+                            <h3>Le cœur du monument</h3>
+                            <p>Le mausolée du Taj Mahal se présente comme une œuvre d'architecture moghole, réalisée en marbre blanc.</p>
+                            <div class="extra-text">
+                                <p>Le bâtiment abrite, au centre, les cénotaphes de Mumtaz Mahal et de Shah Jahan. La qualité des matériaux, notamment la pierre travaillée par la technique de pietra dura, reflète l'excellence artisanale de l'époque.</p>
+                            </div>
+                            <label for="arch1" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch3" class="expand-check">
+                        <div class="card-content">
+                            <h3>Les espaces de contemplation</h3>
+                            <p>Les espaces intérieurs et extérieurs ont été pensés pour offrir des ambiances variées.</p>
+                            <div class="extra-text">
+                                <p>À l'intérieur, l'utilisation maîtrisée du marbre et des incrustations permet de créer des zones de lumière et d'ombre qui révèlent les cénotaphes. Les abords bénéficient d'une organisation typique renforcée par la présence des minarets.</p>
+                            </div>
+                            <label for="arch3" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch5" class="expand-check">
+                        <div class="card-content">
+                            <h3>Plan du Taj-Mahal</h3>
+                            <div class="extra-text">
+                                <img src="images/Taj_site_plan.png">
+                            </div>
+                            <label for="arch5" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="arch-column offset-col">
+                    
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch2" class="expand-check">
+                        <div class="card-content">
+                            <h3>L'organisation spatiale</h3>
+                            <p>L'ensemble du site est conçu selon des principes de symétrie typiques de l'Empire moghol.</p>
+                            <div class="extra-text">
+                                <p>Le plan du monument intègre les différents éléments — minarets, dômes et espaces de circulation — afin de guider naturellement la visite. Le résultat est une distribution harmonieuse qui permet aux visiteurs de comprendre la structure tout en découvrant les subtilités.</p>
+                            </div>
+                            <label for="arch2" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch4" class="expand-check">
+                        <div class="card-content">
+                            <h3>Une harmonisation des matériaux</h3>
+                            <p>Chaque matière utilisée participe à l'unicité du Taj Mahal. Le marbre, choisi pour sa pureté, se marie parfaitement avec les pierres.</p>
+                            <div class="extra-text">
+                                <p>L'emploi du grès rouge et de pierres semi-précieuses (pietra dura) crée un contraste saisissant. Les travaux de restauration témoignent du souci de conserver l'authenticité et la durabilité des matériaux d'origine.</p>
+                            </div>
+                            <label for="arch4" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+                    <div class="expandable-card">
+                        <input type="checkbox" id="arch6" class="expand-check">
+                        <div class="card-content">
+                            <h3>Le Taj Mahal sur une carte</h3>
+                            <div class="extra-text">
+                                <img src="images/ouest-france.png">
+                            </div>
+                            <label for="arch6" class="arrow-btn">∨</label>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="mcn-watermark">
+                        <img src="images/MCN.png" alt="MCN">
+                    </div>
+                </div>
+                <div class="footer-center">
+                    <a href="#">Contact</a>
+                    <a href="#">Réseaux</a>
+                    <a href="Equipe.html">Qui sommes-nous ?</a>
+                </div>
+            </div>
+            <div class="unesco-watermark">UNESCO.</div>
+        </footer>
+
+    </div>
+</body>
+</html>
